@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "terms_url": "https://open.fda.gov/terms/",
+  "terms_sha256": "185b1f0ad1c03dd2a59041795b3bebe40f2fa492ec03d4c687c28cc048d91ae5",
+  "terms_origin": "live fetch",
+  "documentation_url": "https://open.fda.gov/fields/deviceclearance_reference.pdf",
+  "documentation_sha256": "29a58040fa83d41c38dc4f1c8614de3d36a6874aaadad8f0d9b55ec5803f3dca",
+  "documentation_captured": true,
+  "quoted_excerpt": "Unless otherwise noted, the content, data, documentation, code, and related materials on openFDA is public domain and made available with a Creative Commons CC0 1.0 Universal dedication.",
+  "excerpt_found": true,
+  "excerpt_match": "contiguous",
+  "scope": "Captured publisher bytes and quote presence; semantic applicability reviewed separately"
+}

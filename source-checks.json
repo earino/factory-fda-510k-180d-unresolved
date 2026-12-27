@@ -1,0 +1,794 @@
+{
+  "checks": [
+    {
+      "check": "fetched record count matches publisher metadata total",
+      "observed": 16636,
+      "expected": 16636,
+      "passed": true,
+      "field": "meta.results.total",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2015-01-01_2020-06-30_16000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2015-01-01_2020-06-30_16000.json; observed fetched rows 16636; publisher total 16636"
+    },
+    {
+      "check": "download window contains records",
+      "observed": 16636,
+      "expected": "at least one record",
+      "passed": true,
+      "field": "results",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2015-01-01_2020-06-30_16000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2015-01-01_2020-06-30_16000.json; observed rows 16636 for window train"
+    },
+    {
+      "check": "fetched record count matches publisher metadata total",
+      "observed": 1583,
+      "expected": 1583,
+      "passed": true,
+      "field": "meta.results.total",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2020-07-01_2020-12-31_01000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2020-07-01_2020-12-31_01000.json; observed fetched rows 1583; publisher total 1583"
+    },
+    {
+      "check": "download window contains records",
+      "observed": 1583,
+      "expected": "at least one record",
+      "passed": true,
+      "field": "results",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2020-07-01_2020-12-31_01000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2020-07-01_2020-12-31_01000.json; observed rows 1583 for window gap_2020h2"
+    },
+    {
+      "check": "fetched record count matches publisher metadata total",
+      "observed": 4753,
+      "expected": 4753,
+      "passed": true,
+      "field": "meta.results.total",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2021-01-01_2022-06-30_04000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2021-01-01_2022-06-30_04000.json; observed fetched rows 4753; publisher total 4753"
+    },
+    {
+      "check": "download window contains records",
+      "observed": 4753,
+      "expected": "at least one record",
+      "passed": true,
+      "field": "results",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2021-01-01_2022-06-30_04000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2021-01-01_2022-06-30_04000.json; observed rows 4753 for window eval"
+    },
+    {
+      "check": "fetched record count matches publisher metadata total",
+      "observed": 1538,
+      "expected": 1538,
+      "passed": true,
+      "field": "meta.results.total",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2022-07-01_2022-12-31_01000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2022-07-01_2022-12-31_01000.json; observed fetched rows 1538; publisher total 1538"
+    },
+    {
+      "check": "download window contains records",
+      "observed": 1538,
+      "expected": "at least one record",
+      "passed": true,
+      "field": "results",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2022-07-01_2022-12-31_01000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2022-07-01_2022-12-31_01000.json; observed rows 1538 for window gap_2022h2"
+    },
+    {
+      "check": "fetched record count matches publisher metadata total",
+      "observed": 3177,
+      "expected": 3177,
+      "passed": true,
+      "field": "meta.results.total",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed fetched rows 3177; publisher total 3177"
+    },
+    {
+      "check": "download window contains records",
+      "observed": 3177,
+      "expected": "at least one record",
+      "passed": true,
+      "field": "results",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed rows 3177 for window holdout"
+    },
+    {
+      "check": "download produced source records",
+      "observed": 27687,
+      "expected": "at least one source record",
+      "passed": true,
+      "field": "records",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed source records 27687"
+    },
+    {
+      "check": "downloaded window totals are recorded",
+      "observed": {
+        "train": 16636,
+        "gap_2020h2": 1583,
+        "eval": 4753,
+        "gap_2022h2": 1538,
+        "holdout": 3177
+      },
+      "expected": "five receipt windows",
+      "passed": true,
+      "field": "windows",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed window totals {'train': 16636, 'gap_2020h2': 1583, 'eval': 4753, 'gap_2022h2': 1538, 'holdout': 3177}"
+    },
+    {
+      "check": "declared source fields have nonempty coverage",
+      "observed": {
+        "k_number": 27687,
+        "date_received": 27687,
+        "decision_date": 27687,
+        "product_code": 27687,
+        "applicant": 27687,
+        "review_advisory_committee": 27687,
+        "clearance_type": 27687,
+        "third_party_flag": 27687,
+        "statement_or_summary": 27394,
+        "country_code": 27687,
+        "state": 15328,
+        "openfda.device_class": 27683
+      },
+      "expected": "every declared source field has at least one nonempty value",
+      "passed": true,
+      "field": "source_fields",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed source keys ['address_1', 'address_2', 'advisory_committee', 'advisory_committee_description', 'applicant', 'city', 'clearance_type', 'contact', 'country_code', 'date_received', 'decision_code', 'decision_date', 'decision_description', 'device_name', 'expedited_review_flag', 'k_number', 'openfda', 'postal_code', 'product_code', 'review_advisory_committee', 'state', 'statement_or_summary', 'third_party_flag', 'zip_code']; observed coverage {'k_number': 27687, 'date_received': 27687, 'decision_date': 27687, 'product_code': 27687, 'applicant': 27687, 'review_advisory_committee': 27687, 'clearance_type': 27687, 'third_party_flag': 27687, 'statement_or_summary': 27394, 'country_code': 27687, 'state': 15328, 'openfda.device_class': 27683}; missing names []"
+    },
+    {
+      "check": "flattened source has rows",
+      "observed": 27687,
+      "expected": "at least one row",
+      "passed": true,
+      "field": "records",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed flattened rows 27687"
+    },
+    {
+      "check": "non-K records are counted and excluded by the frozen population",
+      "observed": 289,
+      "expected": "count recorded; no abort solely for non-K presence",
+      "passed": true,
+      "field": "k_number",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed non-K rows 289"
+    },
+    {
+      "check": "K-prefixed population is nonempty",
+      "observed": 27398,
+      "expected": "at least one K record",
+      "passed": true,
+      "field": "k_number",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed K rows 27398"
+    },
+    {
+      "check": "missing date fields are excluded and never labeled negative",
+      "observed": {
+        "date_received": 0,
+        "decision_date": 0
+      },
+      "expected": "counts recorded; missing decision rows dropped",
+      "passed": true,
+      "field": "date_received",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed missing date_received 0; missing decision_date 0"
+    },
+    {
+      "check": "rows with decision before receipt are excluded",
+      "observed": 0,
+      "expected": "count recorded; negative durations dropped",
+      "passed": true,
+      "field": "decision_date",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed negative durations 0"
+    },
+    {
+      "check": "label-valid date rows are nonempty",
+      "observed": 27398,
+      "expected": "at least one row",
+      "passed": true,
+      "field": "records",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed label-valid rows 27398"
+    },
+    {
+      "check": "target values are binary",
+      "observed": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "field": "target",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed target values [0, 1]"
+    },
+    {
+      "check": "target has no missing values",
+      "observed": 0,
+      "expected": 0,
+      "passed": true,
+      "field": "target",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed missing target values 0"
+    },
+    {
+      "check": "target uses a strict 180-calendar-day cutoff",
+      "observed": {
+        "sample_rows": 20,
+        "mismatches": 0
+      },
+      "expected": 0,
+      "passed": true,
+      "field": "target",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed sample mismatches 0"
+    },
+    {
+      "check": "rows with missing product_code are excluded by the frozen population",
+      "observed": 0,
+      "expected": "count recorded; missing product_code rows dropped",
+      "passed": true,
+      "field": "product_code",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed missing product_code 0"
+    },
+    {
+      "check": "modeling rows are nonempty after population filters",
+      "observed": 27398,
+      "expected": "at least one row",
+      "passed": true,
+      "field": "records",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed modeling rows 27398"
+    },
+    {
+      "check": "publisher source example matches observed record",
+      "observed": {
+        "date_received": "2017-08-30",
+        "decision_date": "2018-11-14",
+        "clearance_type": "Traditional",
+        "third_party_flag": "N",
+        "product_code": "NEW",
+        "device_class": "2",
+        "decision_code": "SESE",
+        "target": 1
+      },
+      "expected": {
+        "date_received": "2017-08-30",
+        "decision_date": "2018-11-14",
+        "clearance_type": "Traditional",
+        "third_party_flag": "N",
+        "product_code": "NEW",
+        "device_class": "2",
+        "decision_code": "SESE",
+        "target": 1
+      },
+      "passed": true,
+      "field": "k_number",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; example K172602; observed {'date_received': '2017-08-30', 'decision_date': '2018-11-14', 'clearance_type': 'Traditional', 'third_party_flag': 'N', 'product_code': 'NEW', 'device_class': '2', 'decision_code': 'SESE', 'target': 1}; expected {'date_received': '2017-08-30', 'decision_date': '2018-11-14', 'clearance_type': 'Traditional', 'third_party_flag': 'N', 'product_code': 'NEW', 'device_class': '2', 'decision_code': 'SESE', 'target': 1}; mismatched fields []"
+    },
+    {
+      "check": "publisher source example matches observed record",
+      "observed": {
+        "date_received": "2023-09-29",
+        "decision_date": "2024-03-15",
+        "clearance_type": "Traditional",
+        "third_party_flag": "N",
+        "product_code": "POK",
+        "device_class": "2",
+        "decision_code": "SESE",
+        "target": 0
+      },
+      "expected": {
+        "date_received": "2023-09-29",
+        "decision_date": "2024-03-15",
+        "clearance_type": "Traditional",
+        "third_party_flag": "N",
+        "product_code": "POK",
+        "device_class": "2",
+        "decision_code": "SESE",
+        "target": 0
+      },
+      "passed": true,
+      "field": "k_number",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; example K233342; observed {'date_received': '2023-09-29', 'decision_date': '2024-03-15', 'clearance_type': 'Traditional', 'third_party_flag': 'N', 'product_code': 'POK', 'device_class': '2', 'decision_code': 'SESE', 'target': 0}; expected {'date_received': '2023-09-29', 'decision_date': '2024-03-15', 'clearance_type': 'Traditional', 'third_party_flag': 'N', 'product_code': 'POK', 'device_class': '2', 'decision_code': 'SESE', 'target': 0}; mismatched fields []"
+    },
+    {
+      "check": "applicant prior-count join is complete",
+      "observed": 0,
+      "expected": 0,
+      "passed": true,
+      "field": "applicant",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed headers ['window', 'k_number', 'applicant', 'date_received', 'decision_date', 'decision_code', 'decision_description', 'product_code', 'device_class', 'review_advisory_committee', 'clearance_type', 'third_party_flag', 'statement_or_summary', 'country_code', 'state', 'target', 'applicant_prior_submissions']; missing names ['applicant_prior_submissions']; missing applicant prior counts 0"
+    },
+    {
+      "check": "product-code prior-count join is complete",
+      "observed": 0,
+      "expected": 0,
+      "passed": true,
+      "field": "product_code",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed headers ['window', 'k_number', 'applicant', 'date_received', 'decision_date', 'decision_code', 'decision_description', 'product_code', 'device_class', 'review_advisory_committee', 'clearance_type', 'third_party_flag', 'statement_or_summary', 'country_code', 'state', 'target', 'applicant_prior_submissions', 'product_code_prior_volume']; missing names ['product_code_prior_volume']; missing product-code prior counts 0"
+    },
+    {
+      "check": "historical-count features use strictly earlier receipt dates and no outcome columns",
+      "observed": {
+        "applicant_prior_submissions": "date_received only",
+        "product_code_prior_volume": "date_received only"
+      },
+      "expected": "no decision_date or target input",
+      "passed": true,
+      "field": "historical_counts",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; prior counts use only applicant, product_code, and strictly earlier date_received"
+    },
+    {
+      "check": "receipt year and month match date_received",
+      "observed": {
+        "mismatches": 0
+      },
+      "expected": 0,
+      "passed": true,
+      "field": "receipt_year",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed receipt date mismatches 0"
+    },
+    {
+      "check": "modeling-window output is nonempty",
+      "observed": 24311,
+      "expected": "at least one row",
+      "passed": true,
+      "field": "records",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed output rows 24311"
+    },
+    {
+      "check": "split is nonempty",
+      "observed": {
+        "split": "train",
+        "rows": 16468
+      },
+      "expected": "at least one row",
+      "passed": true,
+      "field": "window",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split train; observed rows 16468"
+    },
+    {
+      "check": "split is nonempty",
+      "observed": {
+        "split": "eval",
+        "rows": 4708
+      },
+      "expected": "at least one row",
+      "passed": true,
+      "field": "window",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split eval; observed rows 4708"
+    },
+    {
+      "check": "split is nonempty",
+      "observed": {
+        "split": "holdout",
+        "rows": 3135
+      },
+      "expected": "at least one row",
+      "passed": true,
+      "field": "window",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split holdout; observed rows 3135"
+    },
+    {
+      "check": "modeling rows fall inside their half-open receipt windows",
+      "observed": [],
+      "expected": "no window-bound violations",
+      "passed": true,
+      "field": "date_received",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed window issues []"
+    },
+    {
+      "check": "training labels mature before the next split begins",
+      "observed": {
+        "train_cutoff": "2020-12-27 00:00:00",
+        "eval_start": "2021-01-04 00:00:00",
+        "eval_cutoff": "2022-12-27 00:00:00",
+        "holdout_start": "2023-01-03 00:00:00"
+      },
+      "expected": "both cutoffs are before the next split start",
+      "passed": true,
+      "field": "date_received",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed train cutoff 2020-12-27 00:00:00; eval start 2021-01-04 00:00:00; eval cutoff 2022-12-27 00:00:00; holdout start 2023-01-03 00:00:00"
+    },
+    {
+      "check": "output submission identifiers are unique",
+      "observed": 0,
+      "expected": 0,
+      "passed": true,
+      "field": "k_number",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed duplicate identifier count 0"
+    },
+    {
+      "check": "output submission identifiers are nonempty",
+      "observed": 0,
+      "expected": 0,
+      "passed": true,
+      "field": "k_number",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed empty identifiers 0"
+    },
+    {
+      "check": "declared feature columns are populated",
+      "observed": {
+        "product_code": 24311,
+        "device_class": 24311,
+        "review_advisory_committee": 24311,
+        "clearance_type": 24311,
+        "third_party_flag": 24311,
+        "statement_or_summary": 24311,
+        "country_code": 24311,
+        "state": 13640,
+        "receipt_year": 24311,
+        "receipt_month": 24311,
+        "applicant_prior_submissions": 24311,
+        "product_code_prior_volume": 24311
+      },
+      "expected": "each declared feature has at least one populated value",
+      "passed": true,
+      "field": "features",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed feature population {'product_code': 24311, 'device_class': 24311, 'review_advisory_committee': 24311, 'clearance_type': 24311, 'third_party_flag': 24311, 'statement_or_summary': 24311, 'country_code': 24311, 'state': 13640, 'receipt_year': 24311, 'receipt_month': 24311, 'applicant_prior_submissions': 24311, 'product_code_prior_volume': 24311}; empty features []"
+    },
+    {
+      "check": "output columns contain no null values",
+      "observed": {
+        "k_number": 0,
+        "date_received": 0,
+        "target": 0,
+        "product_code": 0,
+        "device_class": 0,
+        "review_advisory_committee": 0,
+        "clearance_type": 0,
+        "third_party_flag": 0,
+        "statement_or_summary": 0,
+        "country_code": 0,
+        "state": 0,
+        "receipt_year": 0,
+        "receipt_month": 0,
+        "applicant_prior_submissions": 0,
+        "product_code_prior_volume": 0
+      },
+      "expected": "all null counts zero",
+      "passed": true,
+      "field": "columns",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; observed null counts {'k_number': 0, 'date_received': 0, 'target': 0, 'product_code': 0, 'device_class': 0, 'review_advisory_committee': 0, 'clearance_type': 0, 'third_party_flag': 0, 'statement_or_summary': 0, 'country_code': 0, 'state': 0, 'receipt_year': 0, 'receipt_month': 0, 'applicant_prior_submissions': 0, 'product_code_prior_volume': 0}"
+    },
+    {
+      "check": "split has both target classes",
+      "observed": {
+        "split": "train",
+        "target_0": 10984,
+        "target_1": 5484
+      },
+      "expected": "at least one 0 and at least one 1",
+      "passed": true,
+      "field": "target",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split train; observed target counts {0: 10984, 1: 5484}"
+    },
+    {
+      "check": "split has both target classes",
+      "observed": {
+        "split": "eval",
+        "target_0": 2829,
+        "target_1": 1879
+      },
+      "expected": "at least one 0 and at least one 1",
+      "passed": true,
+      "field": "target",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split eval; observed target counts {0: 2829, 1: 1879}"
+    },
+    {
+      "check": "split has both target classes",
+      "observed": {
+        "split": "holdout",
+        "target_0": 2041,
+        "target_1": 1094
+      },
+      "expected": "at least one 0 and at least one 1",
+      "passed": true,
+      "field": "target",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split holdout; observed target counts {0: 2041, 1: 1094}"
+    },
+    {
+      "check": "outcome horizon unit is calendar days",
+      "observed": "calendar day difference between date_received and decision_date",
+      "expected": "calendar days",
+      "passed": true,
+      "field": "outcome_horizon",
+      "kind": "unit",
+      "diagnostic": "publisher field semantics define both dates as calendar dates; the label uses a calendar-day difference"
+    },
+    {
+      "check": "outcome horizon frame starts at FDA receipt date",
+      "observed": "date_received records the FDA Document Control Center receipt date",
+      "expected": "receipt-date frame",
+      "passed": true,
+      "field": "date_received",
+      "kind": "unit",
+      "diagnostic": "publisher field reference defines date_received as the receipt date"
+    },
+    {
+      "check": "outcome horizon threshold is fixed externally",
+      "observed": 180,
+      "expected": 180,
+      "passed": true,
+      "field": "outcome_horizon",
+      "kind": "unit",
+      "diagnostic": "the 180-day threshold is a fixed design choice for launch planning and is not estimated from rows"
+    },
+    {
+      "check": "split output columns match declared schema",
+      "observed": [
+        "k_number",
+        "date_received",
+        "target",
+        "product_code",
+        "device_class",
+        "review_advisory_committee",
+        "clearance_type",
+        "third_party_flag",
+        "statement_or_summary",
+        "country_code",
+        "state",
+        "receipt_year",
+        "receipt_month",
+        "applicant_prior_submissions",
+        "product_code_prior_volume"
+      ],
+      "expected": [
+        "k_number",
+        "date_received",
+        "target",
+        "product_code",
+        "device_class",
+        "review_advisory_committee",
+        "clearance_type",
+        "third_party_flag",
+        "statement_or_summary",
+        "country_code",
+        "state",
+        "receipt_year",
+        "receipt_month",
+        "applicant_prior_submissions",
+        "product_code_prior_volume"
+      ],
+      "passed": true,
+      "field": "columns",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split train; observed headers ['k_number', 'date_received', 'target', 'product_code', 'device_class', 'review_advisory_committee', 'clearance_type', 'third_party_flag', 'statement_or_summary', 'country_code', 'state', 'receipt_year', 'receipt_month', 'applicant_prior_submissions', 'product_code_prior_volume']; missing names []; extra names []"
+    },
+    {
+      "check": "target header is exact",
+      "observed": "target",
+      "expected": "target",
+      "passed": true,
+      "field": "target",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split train; observed target header target; expected target header target"
+    },
+    {
+      "check": "split target is binary",
+      "observed": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "field": "target",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split train; observed target values [0, 1]"
+    },
+    {
+      "check": "time column uses ISO date strings",
+      "observed": "ISO date strings",
+      "expected": "YYYY-MM-DD",
+      "passed": true,
+      "field": "date_received",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split train; observed ISO date format passed True"
+    },
+    {
+      "check": "split file was written",
+      "observed": "/output/extract/public/train.csv",
+      "expected": "existing file",
+      "passed": true,
+      "field": "output",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split train; observed path /output/extract/public/train.csv"
+    },
+    {
+      "check": "split output columns match declared schema",
+      "observed": [
+        "k_number",
+        "date_received",
+        "target",
+        "product_code",
+        "device_class",
+        "review_advisory_committee",
+        "clearance_type",
+        "third_party_flag",
+        "statement_or_summary",
+        "country_code",
+        "state",
+        "receipt_year",
+        "receipt_month",
+        "applicant_prior_submissions",
+        "product_code_prior_volume"
+      ],
+      "expected": [
+        "k_number",
+        "date_received",
+        "target",
+        "product_code",
+        "device_class",
+        "review_advisory_committee",
+        "clearance_type",
+        "third_party_flag",
+        "statement_or_summary",
+        "country_code",
+        "state",
+        "receipt_year",
+        "receipt_month",
+        "applicant_prior_submissions",
+        "product_code_prior_volume"
+      ],
+      "passed": true,
+      "field": "columns",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split eval; observed headers ['k_number', 'date_received', 'target', 'product_code', 'device_class', 'review_advisory_committee', 'clearance_type', 'third_party_flag', 'statement_or_summary', 'country_code', 'state', 'receipt_year', 'receipt_month', 'applicant_prior_submissions', 'product_code_prior_volume']; missing names []; extra names []"
+    },
+    {
+      "check": "target header is exact",
+      "observed": "target",
+      "expected": "target",
+      "passed": true,
+      "field": "target",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split eval; observed target header target; expected target header target"
+    },
+    {
+      "check": "split target is binary",
+      "observed": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "field": "target",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split eval; observed target values [0, 1]"
+    },
+    {
+      "check": "time column uses ISO date strings",
+      "observed": "ISO date strings",
+      "expected": "YYYY-MM-DD",
+      "passed": true,
+      "field": "date_received",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split eval; observed ISO date format passed True"
+    },
+    {
+      "check": "split file was written",
+      "observed": "/output/extract/public/eval.csv",
+      "expected": "existing file",
+      "passed": true,
+      "field": "output",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split eval; observed path /output/extract/public/eval.csv"
+    },
+    {
+      "check": "split output columns match declared schema",
+      "observed": [
+        "k_number",
+        "date_received",
+        "target",
+        "product_code",
+        "device_class",
+        "review_advisory_committee",
+        "clearance_type",
+        "third_party_flag",
+        "statement_or_summary",
+        "country_code",
+        "state",
+        "receipt_year",
+        "receipt_month",
+        "applicant_prior_submissions",
+        "product_code_prior_volume"
+      ],
+      "expected": [
+        "k_number",
+        "date_received",
+        "target",
+        "product_code",
+        "device_class",
+        "review_advisory_committee",
+        "clearance_type",
+        "third_party_flag",
+        "statement_or_summary",
+        "country_code",
+        "state",
+        "receipt_year",
+        "receipt_month",
+        "applicant_prior_submissions",
+        "product_code_prior_volume"
+      ],
+      "passed": true,
+      "field": "columns",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split holdout; observed headers ['k_number', 'date_received', 'target', 'product_code', 'device_class', 'review_advisory_committee', 'clearance_type', 'third_party_flag', 'statement_or_summary', 'country_code', 'state', 'receipt_year', 'receipt_month', 'applicant_prior_submissions', 'product_code_prior_volume']; missing names []; extra names []"
+    },
+    {
+      "check": "target header is exact",
+      "observed": "target",
+      "expected": "target",
+      "passed": true,
+      "field": "target",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split holdout; observed target header target; expected target header target"
+    },
+    {
+      "check": "split target is binary",
+      "observed": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "passed": true,
+      "field": "target",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split holdout; observed target values [0, 1]"
+    },
+    {
+      "check": "time column uses ISO date strings",
+      "observed": "ISO date strings",
+      "expected": "YYYY-MM-DD",
+      "passed": true,
+      "field": "date_received",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split holdout; observed ISO date format passed True"
+    },
+    {
+      "check": "split file was written",
+      "observed": "/output/extract/private/holdout.csv",
+      "expected": "existing file",
+      "passed": true,
+      "field": "output",
+      "source_member": "/tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json",
+      "diagnostic": "selected source member /tmp/factory-source-w9_puss2/openfda_510k_2023-01-01_2023-12-31_03000.json; split holdout; observed path /output/extract/private/holdout.csv"
+    }
+  ]
+}

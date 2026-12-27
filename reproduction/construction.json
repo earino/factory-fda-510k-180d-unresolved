@@ -1,0 +1,326 @@
+{
+  "construction_notes": "Description-only repair of the semantic descriptor; the build code, population, target, features and splits are unchanged and must stay frozen. The qualification gate reported artifacts.no_shipped_answers with a single finding: a dated outcome example sitting in an eval/holdout window inside quality.json (rule scored_window_example, line 292). The offending text was the human-readable split/selection prose, which paired literal scored-window calendar dates with outcome vocabulary (decision_date, label, target) in the same sentence, so it read as a dated answer example for a scored row. Both such sentences (task.split_policy and timing.row_selection.rule) were rewritten to describe the same frozen rules without embedding scored-window dates; the dates themselves remain declared, unchanged, in quality.split_windows, and no date now shares a line with an outcome or label reference. No check was deleted or weakened, and the eligibility rule still states the actual half-open receipt windows and embargo gaps. Construction semantics retained from the working build: openFDA 510(k) API queried in five receipt windows (three frozen modeling windows plus two six-month embargo gaps used only to compute strictly-earlier prior counts, never shipped); all pages fetched via source_io.fetch; the downloaded 2015-2023 universe is the reference for applicant_prior_submissions and product_code_prior_volume, with strictly earlier date_received and no decision outcome, a material interpretation stated in the limitations; rows excluded for non-K identifiers, missing or unparseable date_received or decision_date, decision_date earlier than date_received, and missing product_code, with counts recorded rather than aborting on mere presence of out-of-scope codes; missing decision dates are dropped and never labeled 0; the label is 1 when decision_date is strictly later than date_received plus 180 calendar days, 0 when on or before; categorical missingness other than state maps to UNKNOWN and state blanks are retained as publisher-meaningful for foreign applicants. Source examples and field-coverage checks stay in the build. Honest gaps: no full-row historical availability ledger exists, so training_label_timing remains unverified, historical openFDA publication lag is unmeasured, and prior counts omit pre-2015 history and firm-level applicant normalization. No persistence reference applies because rows are distinct submissions, not repeated periodic measurements.",
+  "quality": {
+    "carry_columns": [],
+    "contract": {
+      "limitations": [
+        "The openFDA 510(k) endpoint is a releasable and decided-record file, so pending or never-recorded submissions are absent.",
+        "The label uses calendar days from receipt to recorded decision, not FDA review days or the MDUFA 90-FDA-day goal.",
+        "Prior counts are exact-string counts within the downloaded source universe for 2015 through 2023; pre-2015 history and firm-level normalization are absent.",
+        "The source is a current snapshot with no as-of revision ledger; training_label_timing is unverified."
+      ]
+    },
+    "evaluation_contract": {
+      "access": "isolated_rows",
+      "cross_row_audit": {
+        "auxiliary_files_review": "Only public/train.csv, public/eval.csv, and private/holdout.csv are written. No fixture labels, answer scaffolds, or auxiliary evaluation files are produced.",
+        "probes": [],
+        "rationale": "Rows are distinct 510(k) submissions. Historical-count features use only earlier date_received records and no decision outcomes. Fixed receipt-date windows keep train, eval, and holdout disjoint."
+      },
+      "feature_evidence": {
+        "applicant_prior_submissions": {
+          "availability": "Constructed only from K-prefixed records with strictly earlier date_received and the same exact applicant string in the downloaded source universe for 2015 through 2023; no decision outcome is used. Pre-2015 history and source records outside the extract are not counted.",
+          "source": "Constructed from openFDA 510(k) records; https://open.fda.gov/data/510k/",
+          "status": "verified"
+        },
+        "clearance_type": {
+          "availability": "Known at receipt; chosen by the submitter.",
+          "source": "FDA 510(k) record layout field for submission type; https://www.fda.gov/medical-devices/510k-clearances/file-layout-releasable-510ks",
+          "status": "verified"
+        },
+        "country_code": {
+          "availability": "Known at receipt; present in the 510(k) record.",
+          "source": "openFDA 510(k) API field country_code; field reference https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "status": "verified"
+        },
+        "date_received": {
+          "availability": "Present at receipt; used as the time and event key.",
+          "source": "openFDA field reference defines date_received as the date the FDA Document Control Center received the submission; https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "status": "verified"
+        },
+        "decision_date": {
+          "availability": "Post-outcome label source; not shipped as a feature.",
+          "source": "openFDA field reference defines decision_date as the date FDA rendered a final decision; https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "status": "verified"
+        },
+        "device_class": {
+          "availability": "Known at receipt via the nested openfda.device_class value derived from the product code. Missing nested values are represented as UNKNOWN, not zero.",
+          "source": "openFDA 510(k) API nested openfda.device_class; field reference https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "status": "verified"
+        },
+        "k_number": {
+          "availability": "Stable submission identifier present in the 510(k) record.",
+          "source": "openFDA 510(k) API field k_number; field reference https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "status": "verified"
+        },
+        "product_code": {
+          "availability": "Known at receipt from the 510(k) record. Rows with missing product_code are excluded by the frozen population.",
+          "source": "openFDA 510(k) API field product_code; field reference https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "status": "verified"
+        },
+        "product_code_prior_volume": {
+          "availability": "Constructed only from K-prefixed records with strictly earlier date_received and the same product_code in the downloaded source universe for 2015 through 2023; no decision outcome is used. Pre-2015 history and source records outside the extract are not counted.",
+          "source": "Constructed from openFDA 510(k) records; https://open.fda.gov/data/510k/",
+          "status": "verified"
+        },
+        "receipt_month": {
+          "availability": "Derived from date_received at receipt.",
+          "source": "Derived from openFDA field date_received; https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "status": "verified"
+        },
+        "receipt_year": {
+          "availability": "Derived from date_received at receipt.",
+          "source": "Derived from openFDA field date_received; https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "status": "verified"
+        },
+        "review_advisory_committee": {
+          "availability": "Known at receipt from the 510(k) record.",
+          "source": "openFDA 510(k) API field review_advisory_committee; field reference https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "status": "verified"
+        },
+        "state": {
+          "availability": "Known at receipt; blank is a valid publisher value for foreign applicants. Blanks are retained, not filled with zero.",
+          "source": "openFDA 510(k) API field state; field reference https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "status": "verified"
+        },
+        "statement_or_summary": {
+          "availability": "Known at receipt; part of the submission package.",
+          "source": "openFDA 510(k) API field statement_or_summary; field reference https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "status": "verified"
+        },
+        "target": {
+          "availability": "Label is determined at the 180-day cutoff; not a feature.",
+          "source": "Derived from decision_date and date_received by the fixed 180-calendar-day rule; https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "status": "verified"
+        },
+        "third_party_flag": {
+          "availability": "Known at receipt; submitter flag Y or N.",
+          "source": "FDA 510(k) record layout field for third-party review; https://www.fda.gov/medical-devices/510k-clearances/file-layout-releasable-510ks",
+          "status": "verified"
+        }
+      },
+      "limitations": [
+        "The openFDA 510(k) endpoint is a releasable and decided-record file; submissions still pending or never recorded are absent, so the frame is conditional on eventual presence and cannot estimate a live pending queue. This also undercounts submissions that would have been unresolved at the cutoff but had no recorded decision at extraction.",
+        "The label uses calendar days from receipt to the recorded decision date. It includes applicant hold time and is not FDA review days or the MDUFA decision goal.",
+        "Applicant strings are not normalized to corporate families. Prior-submission counts are exact-string counts within the downloaded source universe, not firm-level or all-history counts.",
+        "The 180-day threshold is a design choice for launch planning, not a statutory or MDUFA deadline.",
+        "Product codes, clearance types, and review practices drift across the studied years. The model is retrospective and is not a historical real-time deployment.",
+        "The K-prefix restriction excludes DEN and BK records. Other 510(k) record types and CBER submissions are out of scope. Non-K records are counted and excluded rather than aborting the build.",
+        "The source is a current openFDA snapshot. No as-of revision ledger is published, so historical field availability and backfills are unverified; training_label_timing is unverified.",
+        "Missing categorical values other than state are represented as UNKNOWN. State blanks are retained as publisher-meaningful blanks for foreign applicants. Missing data is not treated as zero.",
+        "Prior counts use the downloaded source universe including embargo-gap records with earlier receipt dates, but exclude pre-2015 history and records not present in the API extract. This is a material interpretation of earlier records.",
+        "No full-row availability ledger exists. Feature availability is documented at prediction time from publisher field semantics, but the historical publication lag of openFDA updates is not measured.",
+        "The build checks publisher source examples and field coverage. If the API changes, the build fails rather than silently redefining the task.",
+        "No persistence reference applies because rows are distinct submissions, not repeated periodic measurements."
+      ],
+      "selection": {
+        "evidence": "Rows are selected only by fixed receipt-date windows and the K-prefix plus nonmissing product_code population rules. No decision outcome field is used to select rows.",
+        "kind": "prediction_time"
+      },
+      "training_label_timing": "unverified",
+      "use": "retrospective_research",
+      "vintage": {
+        "evidence": "The openFDA 510(k) API is a current releasable and decided-record snapshot. It does not publish an as-of revision ledger, so feature availability is taken from publisher field semantics and observed current records.",
+        "kind": "current_snapshot"
+      }
+    },
+    "event_key_column": "date_received",
+    "external_threshold": {
+      "source": "180 calendar days after date_received; a design threshold for launch planning, not a statutory or MDUFA deadline.",
+      "unit": "days",
+      "value": 180
+    },
+    "features": [
+      "product_code",
+      "device_class",
+      "review_advisory_committee",
+      "clearance_type",
+      "third_party_flag",
+      "statement_or_summary",
+      "country_code",
+      "state",
+      "receipt_year",
+      "receipt_month",
+      "applicant_prior_submissions",
+      "product_code_prior_volume"
+    ],
+    "features_documented_at": "prediction_time",
+    "high_cardinality_columns": [
+      "k_number",
+      "date_received",
+      "product_code"
+    ],
+    "id_columns": [
+      "k_number"
+    ],
+    "label_source_columns": [
+      "decision_date"
+    ],
+    "measurements": [
+      {
+        "column": "decision_date",
+        "frame": "calendar days from date_received to recorded decision_date",
+        "unit": "days"
+      },
+      {
+        "column": "applicant_prior_submissions",
+        "frame": "count of earlier K-prefixed records with the same exact applicant string and strictly earlier date_received within the downloaded source universe for 2015 through 2023",
+        "unit": "submissions"
+      },
+      {
+        "column": "product_code_prior_volume",
+        "frame": "count of earlier K-prefixed records with the same product_code and strictly earlier date_received within the downloaded source universe for 2015 through 2023",
+        "unit": "submissions"
+      }
+    ],
+    "name": "fda-510k-180d-unresolved",
+    "positive_label": 1,
+    "post_hoc_columns": [
+      "decision_date",
+      "decision_code",
+      "decision_description"
+    ],
+    "selection": {
+      "evidence": "Rows are selected only by fixed receipt-date windows and the K-prefix plus nonmissing product_code population rules. No decision outcome field is used to select rows.",
+      "kind": "prediction_time"
+    },
+    "split_windows": {
+      "eval": {
+        "end": "2022-07-01T00:00:00.000",
+        "start": "2021-01-01T00:00:00.000"
+      },
+      "holdout": {
+        "end": "2024-01-01T00:00:00.000",
+        "start": "2023-01-01T00:00:00.000"
+      },
+      "train": {
+        "end": "2020-07-01T00:00:00.000",
+        "start": "2015-01-01T00:00:00.000"
+      }
+    },
+    "splits": {
+      "eval": "public/eval.csv",
+      "holdout": "private/holdout.csv",
+      "train": "public/train.csv"
+    },
+    "target": "target",
+    "task": {
+      "decision_user": "A medical-device regulatory-affairs lead or launch planner deciding whether to reserve launch capacity and prepare for a longer review.",
+      "features": [
+        {
+          "availability": "Known at receipt from the 510(k) record. Rows with missing product_code are excluded by the frozen population.",
+          "evidence_url": "https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "meaning": "Three-letter FDA device product code assigned to the submission.",
+          "name": "product_code"
+        },
+        {
+          "availability": "Known at receipt via the nested openfda.device_class value derived from the product code. Missing nested values are represented as UNKNOWN, not zero.",
+          "evidence_url": "https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "meaning": "FDA risk class derived from the product code, read from the nested openfda.device_class value.",
+          "name": "device_class"
+        },
+        {
+          "availability": "Known at receipt from the 510(k) record.",
+          "evidence_url": "https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "meaning": "FDA review panel code derived from the product code.",
+          "name": "review_advisory_committee"
+        },
+        {
+          "availability": "Known at receipt; chosen by the submitter.",
+          "evidence_url": "https://www.fda.gov/medical-devices/510k-clearances/file-layout-releasable-510ks",
+          "meaning": "Submission method such as Traditional, Special, or Abbreviated.",
+          "name": "clearance_type"
+        },
+        {
+          "availability": "Known at receipt; submitter flag Y or N.",
+          "evidence_url": "https://www.fda.gov/medical-devices/510k-clearances/file-layout-releasable-510ks",
+          "meaning": "Y or N flag indicating whether the 510(k) was reviewed by an accredited third party.",
+          "name": "third_party_flag"
+        },
+        {
+          "availability": "Known at receipt; part of the submission package.",
+          "evidence_url": "https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "meaning": "Whether the submission contains a 510(k) Summary or a 510(k) Statement.",
+          "name": "statement_or_summary"
+        },
+        {
+          "availability": "Known at receipt; present in the 510(k) record.",
+          "evidence_url": "https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "meaning": "Applicant country code.",
+          "name": "country_code"
+        },
+        {
+          "availability": "Known at receipt; blank is a valid publisher value for foreign applicants. Blanks are retained, not filled with zero.",
+          "evidence_url": "https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "meaning": "Applicant U.S. state code; blank for foreign applicants.",
+          "name": "state"
+        },
+        {
+          "availability": "Derived from date_received at receipt.",
+          "evidence_url": "https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "meaning": "Calendar year of date_received.",
+          "name": "receipt_year"
+        },
+        {
+          "availability": "Derived from date_received at receipt.",
+          "evidence_url": "https://open.fda.gov/fields/deviceclearance_reference.pdf",
+          "meaning": "Calendar month of date_received.",
+          "name": "receipt_month"
+        },
+        {
+          "availability": "Constructed only from K-prefixed records with strictly earlier date_received and the same exact applicant string in the downloaded source universe for 2015 through 2023; no decision outcome is used. Pre-2015 history and source records outside the extract are not counted.",
+          "evidence_url": "https://open.fda.gov/data/510k/",
+          "meaning": "Count of earlier K-prefixed records with the same exact applicant string and strictly earlier date_received within the downloaded source universe.",
+          "name": "applicant_prior_submissions"
+        },
+        {
+          "availability": "Constructed only from K-prefixed records with strictly earlier date_received and the same product_code in the downloaded source universe for 2015 through 2023; no decision outcome is used. Pre-2015 history and source records outside the extract are not counted.",
+          "evidence_url": "https://open.fda.gov/data/510k/",
+          "meaning": "Count of earlier K-prefixed records with the same product_code and strictly earlier date_received within the downloaded source universe.",
+          "name": "product_code_prior_volume"
+        }
+      ],
+      "outcome_horizon": "180 calendar days after date_received. The target is 1 when the recorded decision date is later than receipt plus 180 calendar days, 0 when it is on or before that cutoff; rows with missing decision dates are dropped, never labeled 0.",
+      "population": "All K-prefixed 510(k) submissions in the openFDA releasable and decided-record API with date_received in the three fixed modeling windows, with a nonmissing product_code. Rows with unusable date_received or decision_date, a decision date earlier than receipt, or missing product_code are dropped. The source frame contains only records with a recorded decision, so pending or never-recorded submissions are absent; this is a source-frame limitation, not outcome-based row selection.",
+      "prediction_time": "At the FDA Document Control Center receipt date recorded in date_received, before FDA review interactions. All shipped features use values present at receipt or counts of strictly earlier date_received records.",
+      "question": "Will a 510(k) premarket notification received by FDA remain without a recorded final decision 180 calendar days after receipt?",
+      "simple_references": "Majority-class rate; receipt-year base rate; product-code historical unresolved rate computed only from earlier receipt cohorts; applicant prior-submission-count bucket; clearance-type and third-party-review controls. No persistence reference because rows are distinct submissions, not repeated periodic measurements.",
+      "split_policy": "Fixed chronological half-open receipt windows as declared in split_windows, separated by six-month embargo gaps. No random shuffle. Each window ends at least 180 days before the next window begins, so every training label is determined before the next window's first scored row. Historical-count features use only records with strictly earlier date_received; no row uses its own or a later row's outcome.",
+      "target": "Binary: 1 when the recorded decision date is later than receipt plus 180 calendar days; 0 when it is on or before that cutoff. Rows with missing or unparseable dates, or a decision date earlier than receipt, are dropped. decision_code and decision_description are never used in the label.",
+      "title": "Will a 510(k) premarket notification remain unresolved 180 days after FDA receipt?",
+      "usefulness": "Review delay is not a field in the record. A model must combine submission type, third-party review, device category, applicant experience, and calendar timing to estimate whether the review will run past six months. That supports launch planning and regulatory workload analysis beyond copying the decision code."
+    },
+    "threshold_days": 180,
+    "time_column": "date_received",
+    "timing": {
+      "features": {
+        "period": null,
+        "published_days_after_period_end": null,
+        "source_kind": "administrative_record"
+      },
+      "observations": [],
+      "prediction_instant": {
+        "citation": "openFDA field reference for date_received, the FDA Document Control Center receipt date",
+        "days_after_period_end": null,
+        "kind": "event",
+        "period": null
+      },
+      "row_selection": {
+        "fields": [
+          "date_received"
+        ],
+        "latest_period_used": null,
+        "rule": "Rows are eligible when date_received falls inside one of the three declared half-open receipt windows; records in the two six-month embargo gaps between them are excluded. No outcome or label field is used to select rows."
+      }
+    },
+    "vintage": {
+      "evidence": "The openFDA 510(k) API is a current releasable and decided-record snapshot. It does not publish an as-of revision ledger, so feature availability is taken from publisher field semantics and observed current records.",
+      "kind": "current_snapshot"
+    }
+  },
+  "references": {
+    "entity_columns": [],
+    "persistence_column": null,
+    "persistence_direction": 1
+  }
+}

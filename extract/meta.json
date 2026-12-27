@@ -1,0 +1,51 @@
+{
+  "name": "fda-510k-180d-unresolved",
+  "description": "Will a 510(k) premarket notification received by FDA remain without a recorded final decision 180 calendar days after receipt?",
+  "target": "target",
+  "positive_label": 1,
+  "id_columns": [
+    "k_number"
+  ],
+  "columns": [
+    "k_number",
+    "date_received",
+    "target",
+    "product_code",
+    "device_class",
+    "review_advisory_committee",
+    "clearance_type",
+    "third_party_flag",
+    "statement_or_summary",
+    "country_code",
+    "state",
+    "receipt_year",
+    "receipt_month",
+    "applicant_prior_submissions",
+    "product_code_prior_volume"
+  ],
+  "rows": {
+    "train": 16468,
+    "eval": 4708,
+    "holdout": 3135
+  },
+  "positive_rate": {
+    "train": 0.3330094729171727,
+    "eval": 0.39910790144435004,
+    "holdout": 0.34896331738437003
+  },
+  "split": {
+    "eval": {
+      "end": "2022-07-01T00:00:00.000",
+      "start": "2021-01-01T00:00:00.000"
+    },
+    "holdout": {
+      "end": "2024-01-01T00:00:00.000",
+      "start": "2023-01-01T00:00:00.000"
+    },
+    "train": {
+      "end": "2020-07-01T00:00:00.000",
+      "start": "2015-01-01T00:00:00.000"
+    }
+  },
+  "split_description": "Fixed chronological boundaries by `date_received`: train 2015-01-01 to 2020-06-30; embargo 2020-07-01 to 2020-12-31; eval 2021-01-01 to 2022-06-30; embargo 2022-07-01 to 2022-12-31; holdout 2023-01-01 to 2023-12-31. No random shuffle. Each split ends at least 180 days before the next begins, so every training label is determined before the next split's decision instant. Historical-count features use only records with earlier `date_received`; no row uses its own or a later row's `decision_date`."
+}

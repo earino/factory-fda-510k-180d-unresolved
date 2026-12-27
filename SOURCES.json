@@ -1,0 +1,226 @@
+{
+  "publisher-terms.snapshot": {
+    "url": "https://open.fda.gov/terms/",
+    "bytes": 130920,
+    "sha256": "185b1f0ad1c03dd2a59041795b3bebe40f2fa492ec03d4c687c28cc048d91ae5",
+    "retrieved_at_unix": 1798375263.7281551,
+    "transport_attempts": 1
+  },
+  "publisher-documentation.snapshot": {
+    "url": "https://open.fda.gov/fields/deviceclearance_reference.pdf",
+    "bytes": 54523,
+    "sha256": "29a58040fa83d41c38dc4f1c8614de3d36a6874aaadad8f0d9b55ec5803f3dca",
+    "retrieved_at_unix": 1798375264.0971472,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2015-01-01_2020-06-30_00000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2015-01-01+TO+2020-06-30]&sort=date_received:asc&limit=1000&skip=0",
+    "bytes": 10517010,
+    "sha256": "7dfb239a1e6e9b2ffdc0aef8fb4d9499b7a61d32ac2ae5d510657198a7a8538f",
+    "retrieved_at_unix": 1798375269.5175874,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2015-01-01_2020-06-30_01000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2015-01-01+TO+2020-06-30]&sort=date_received:asc&limit=1000&skip=1000",
+    "bytes": 10876168,
+    "sha256": "d2b0358e6dba85affdc64dfbbeed7830decec1f002af1c0ff57b257b9f0d4059",
+    "retrieved_at_unix": 1798375272.8087585,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2015-01-01_2020-06-30_02000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2015-01-01+TO+2020-06-30]&sort=date_received:asc&limit=1000&skip=2000",
+    "bytes": 11065528,
+    "sha256": "f507f82c773ad856101536becd126c9a49247b07616bae53fed60dc32c733b3f",
+    "retrieved_at_unix": 1798375275.932805,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2015-01-01_2020-06-30_03000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2015-01-01+TO+2020-06-30]&sort=date_received:asc&limit=1000&skip=3000",
+    "bytes": 10914628,
+    "sha256": "3a58d1bbd3d073e5e21bb46fca5bc41821f21ad3956435510b9632790ffc1a8d",
+    "retrieved_at_unix": 1798375279.1560981,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2015-01-01_2020-06-30_04000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2015-01-01+TO+2020-06-30]&sort=date_received:asc&limit=1000&skip=4000",
+    "bytes": 10788938,
+    "sha256": "4f9053737f04f847e795ca961d700a2f2ba1da712487d9df9f3246021b79234c",
+    "retrieved_at_unix": 1798375282.2356784,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2015-01-01_2020-06-30_05000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2015-01-01+TO+2020-06-30]&sort=date_received:asc&limit=1000&skip=5000",
+    "bytes": 10490258,
+    "sha256": "89db69dd3d8863a37508ed2c668dcd9ef6c294b5781f2c5dd7a8d8dfb1d4a779",
+    "retrieved_at_unix": 1798375285.44872,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2015-01-01_2020-06-30_06000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2015-01-01+TO+2020-06-30]&sort=date_received:asc&limit=1000&skip=6000",
+    "bytes": 11604336,
+    "sha256": "002043c3eccd2fa2eac6fa478a84fd81c8d7c464e0227d116581b15bfce68469",
+    "retrieved_at_unix": 1798375288.6339443,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2015-01-01_2020-06-30_07000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2015-01-01+TO+2020-06-30]&sort=date_received:asc&limit=1000&skip=7000",
+    "bytes": 10774491,
+    "sha256": "fed1333ac1aed83fcd97fd583dd3f420b5f43e3a2535545198ee92da79ae1ae2",
+    "retrieved_at_unix": 1798375291.4619942,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2015-01-01_2020-06-30_08000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2015-01-01+TO+2020-06-30]&sort=date_received:asc&limit=1000&skip=8000",
+    "bytes": 10499795,
+    "sha256": "1e3b83be38b2804aa052618c8f1e5334cc04291b5325c03c2a3aa8a2dc289fa5",
+    "retrieved_at_unix": 1798375294.4499977,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2015-01-01_2020-06-30_09000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2015-01-01+TO+2020-06-30]&sort=date_received:asc&limit=1000&skip=9000",
+    "bytes": 10748199,
+    "sha256": "682e51799ceb7cf699f3a8a93fd96af58e02d90cf613f7c6624d157bde30d26f",
+    "retrieved_at_unix": 1798375297.4031024,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2015-01-01_2020-06-30_10000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2015-01-01+TO+2020-06-30]&sort=date_received:asc&limit=1000&skip=10000",
+    "bytes": 10224042,
+    "sha256": "b781f5a8ecfcee4261addebf0776b81c1b92045971570a628d065eb15d65643b",
+    "retrieved_at_unix": 1798375300.282019,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2015-01-01_2020-06-30_11000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2015-01-01+TO+2020-06-30]&sort=date_received:asc&limit=1000&skip=11000",
+    "bytes": 10799689,
+    "sha256": "edc864046de18c6d4b9c1d2efe568ac80450e91103c74a27e80ef5f88144b7a5",
+    "retrieved_at_unix": 1798375303.8279445,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2015-01-01_2020-06-30_12000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2015-01-01+TO+2020-06-30]&sort=date_received:asc&limit=1000&skip=12000",
+    "bytes": 10488726,
+    "sha256": "7f8398cd52a181dcceeb0ef3a96602dcc1494b6b8bddcca09ce30fc6bf560869",
+    "retrieved_at_unix": 1798375306.7391741,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2015-01-01_2020-06-30_13000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2015-01-01+TO+2020-06-30]&sort=date_received:asc&limit=1000&skip=13000",
+    "bytes": 10582490,
+    "sha256": "6e92959e13563151ba896c82dee98fc2dbfc590a49cd37880fe991a85e9f0a74",
+    "retrieved_at_unix": 1798375310.0121462,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2015-01-01_2020-06-30_14000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2015-01-01+TO+2020-06-30]&sort=date_received:asc&limit=1000&skip=14000",
+    "bytes": 10793909,
+    "sha256": "86d0a5541fcacb12d2dcbd88122725b260bb3633fe2dfa60bd26544b3b83be75",
+    "retrieved_at_unix": 1798375313.0171802,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2015-01-01_2020-06-30_15000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2015-01-01+TO+2020-06-30]&sort=date_received:asc&limit=1000&skip=15000",
+    "bytes": 10733870,
+    "sha256": "f7c18cad1c922cc7119672a3d14528f02d7ab4eb88eb20a0eccabb497fe1cc93",
+    "retrieved_at_unix": 1798375315.9434364,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2015-01-01_2020-06-30_16000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2015-01-01+TO+2020-06-30]&sort=date_received:asc&limit=1000&skip=16000",
+    "bytes": 6955359,
+    "sha256": "25c3d6697010b46633def7895914a13269c0d39652daa0b6bcc8421996f7cdfc",
+    "retrieved_at_unix": 1798375318.4106417,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2020-07-01_2020-12-31_00000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2020-07-01+TO+2020-12-31]&sort=date_received:asc&limit=1000&skip=0",
+    "bytes": 11679745,
+    "sha256": "4d08674dcf85adcd3dab24737f278297dcf5933e0e7540416c27d1665e6aaf45",
+    "retrieved_at_unix": 1798375321.6432705,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2020-07-01_2020-12-31_01000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2020-07-01+TO+2020-12-31]&sort=date_received:asc&limit=1000&skip=1000",
+    "bytes": 6674387,
+    "sha256": "ddcb958ba3c3613a436d85cae21aec794110505193aa77294416a0609274fcb3",
+    "retrieved_at_unix": 1798375324.637807,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2021-01-01_2022-06-30_00000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2021-01-01+TO+2022-06-30]&sort=date_received:asc&limit=1000&skip=0",
+    "bytes": 11799709,
+    "sha256": "12301d696fee6fe51601baa009a4c399f8f5649284dc4823605e47c5924f8486",
+    "retrieved_at_unix": 1798375327.689116,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2021-01-01_2022-06-30_01000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2021-01-01+TO+2022-06-30]&sort=date_received:asc&limit=1000&skip=1000",
+    "bytes": 11414555,
+    "sha256": "aa9bd2ee8d9f2123c2f420b04006afbd01f8c8ce8d4b1312040a264c8eb25e66",
+    "retrieved_at_unix": 1798375330.6117396,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2021-01-01_2022-06-30_02000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2021-01-01+TO+2022-06-30]&sort=date_received:asc&limit=1000&skip=2000",
+    "bytes": 11556108,
+    "sha256": "24ac3ee809ad4fc877205760ce6c5f09eef63feb878c3f948d6368622b6791a3",
+    "retrieved_at_unix": 1798375333.8822103,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2021-01-01_2022-06-30_03000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2021-01-01+TO+2022-06-30]&sort=date_received:asc&limit=1000&skip=3000",
+    "bytes": 10391272,
+    "sha256": "4da274c7c2cb8dc462c7684363bf0071575392cbfea9efb9bd79472e281014be",
+    "retrieved_at_unix": 1798375336.6628125,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2021-01-01_2022-06-30_04000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2021-01-01+TO+2022-06-30]&sort=date_received:asc&limit=1000&skip=4000",
+    "bytes": 8063551,
+    "sha256": "3597a469bbee497d768e6c119d7174996978a6000d74b3a70b2bb71e5beecd41",
+    "retrieved_at_unix": 1798375339.7439113,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2022-07-01_2022-12-31_00000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2022-07-01+TO+2022-12-31]&sort=date_received:asc&limit=1000&skip=0",
+    "bytes": 10825932,
+    "sha256": "bf13bddbc24fa8dae7568e03de8beba7756d8e59c6d222de948a79caa41c18ac",
+    "retrieved_at_unix": 1798375342.6210093,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2022-07-01_2022-12-31_01000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2022-07-01+TO+2022-12-31]&sort=date_received:asc&limit=1000&skip=1000",
+    "bytes": 5785611,
+    "sha256": "90a3f94a25d531c5345ae3fceea331828bce4bd09df62b01f2479e3e8deaab5a",
+    "retrieved_at_unix": 1798375345.117248,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2023-01-01_2023-12-31_00000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2023-01-01+TO+2023-12-31]&sort=date_received:asc&limit=1000&skip=0",
+    "bytes": 10783731,
+    "sha256": "24eb5c30ee7dd3e4976f06894118129b0eb4f1f89da19f73079218b672c38b9c",
+    "retrieved_at_unix": 1798375348.2564733,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2023-01-01_2023-12-31_01000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2023-01-01+TO+2023-12-31]&sort=date_received:asc&limit=1000&skip=1000",
+    "bytes": 10247753,
+    "sha256": "4a59b851bb449f88135af62d486b7460056c0b3c8ded3a6cf66a86758f8e8348",
+    "retrieved_at_unix": 1798375351.489619,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2023-01-01_2023-12-31_02000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2023-01-01+TO+2023-12-31]&sort=date_received:asc&limit=1000&skip=2000",
+    "bytes": 10193458,
+    "sha256": "6da38da82a03cbf8cb4aecb36caf64dbec3d6a391420f0c303562835355d6a2f",
+    "retrieved_at_unix": 1798375354.5224466,
+    "transport_attempts": 1
+  },
+  "openfda_510k_2023-01-01_2023-12-31_03000.json": {
+    "url": "https://api.fda.gov/device/510k.json?search=date_received:[2023-01-01+TO+2023-12-31]&sort=date_received:asc&limit=1000&skip=3000",
+    "bytes": 1683370,
+    "sha256": "8b97f20fd2b3681ef970d71e5a9d22930c0139ee1b2f80eb5c63462f4c54b2e4",
+    "retrieved_at_unix": 1798375356.6030896,
+    "transport_attempts": 1
+  }
+}
